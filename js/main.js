@@ -74,6 +74,38 @@ document.addEventListener("DOMContentLoaded", () => {
             }
         });
     }
+
+    // --- Poster Lightbox Modal ---
+    const posterTrigger = document.getElementById('posterTrigger');
+    const posterModal = document.getElementById('posterModal');
+    const posterModalOverlay = document.getElementById('posterModalOverlay');
+    const posterModalClose = document.getElementById('posterModalClose');
+    const posterModalImg = document.getElementById('posterModalImg');
+
+    function openPosterModal() {
+        posterModal.classList.add('active');
+        posterModal.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+    }
+
+    function closePosterModal() {
+        posterModal.classList.remove('active');
+        posterModal.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = '';
+    }
+
+    if (posterTrigger && posterModal) {
+        posterTrigger.addEventListener('click', openPosterModal);
+        if (posterModalClose) posterModalClose.addEventListener('click', closePosterModal);
+        if (posterModalOverlay) posterModalOverlay.addEventListener('click', closePosterModal);
+        if (posterModalImg) posterModalImg.addEventListener('click', closePosterModal);
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && posterModal.classList.contains('active')) {
+                closePosterModal();
+            }
+        });
+    }
     // --- Scroll Reveal Animation ---
     const reveals = document.querySelectorAll('.reveal');
 

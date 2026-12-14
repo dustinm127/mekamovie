@@ -761,6 +761,97 @@ h1, h2, h3 {
     align-items: center;
 }
 
+.poster-trigger {
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: zoom-in;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.poster-trigger:focus-visible {
+    outline: 1px solid var(--color-crimson);
+    outline-offset: 6px;
+}
+
+/* --- Poster Lightbox Modal --- */
+.poster-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 1050;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.35s ease, visibility 0.35s ease;
+}
+
+.poster-modal.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.poster-modal-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(4, 4, 6, 0.94);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    cursor: zoom-out;
+}
+
+.poster-modal-content {
+    position: relative;
+    z-index: 1051;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 92vw;
+    max-height: 92vh;
+    transform: scale(0.94);
+    transition: transform 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.poster-modal.active .poster-modal-content {
+    transform: scale(1);
+}
+
+.poster-modal-img {
+    max-width: 92vw;
+    max-height: 92vh;
+    width: auto;
+    height: auto;
+    display: block;
+    border-radius: 2px;
+    cursor: zoom-out;
+    box-shadow:
+        0 30px 90px rgba(0, 0, 0, 0.9),
+        0 0 60px rgba(139, 0, 0, 0.35);
+}
+
+.poster-modal-close {
+    position: fixed;
+    top: 1.5rem;
+    right: 1.75rem;
+    z-index: 1052;
+    background: none;
+    border: none;
+    color: rgba(216, 210, 197, 0.7);
+    font-size: 2.25rem;
+    line-height: 1;
+    cursor: pointer;
+    padding: 0.35rem 0.6rem;
+    transition: color 0.3s ease;
+}
+
+.poster-modal-close:hover {
+    color: #fff;
+}
+
 .poster-image-split {
     max-height: 75vh;
     width: auto;

@@ -180,7 +180,9 @@
 
                 <!-- Right: Poster Asset -->
                 <div class="split-slide-poster">
-                    <img src="assets/poster.jpg?v=7" alt="MEKA Movie Poster - 7 Official Selections & Award Winner" class="poster-image-split" loading="lazy">
+                    <button type="button" class="poster-trigger" id="posterTrigger" aria-label="View full-size MEKA movie poster">
+                        <img src="assets/poster.jpg?v=7" alt="MEKA Movie Poster - 7 Official Selections & Award Winner" class="poster-image-split" loading="lazy">
+                    </button>
                 </div>
             </div>
         </section>
@@ -229,6 +231,15 @@
                     allowfullscreen
                 ></iframe>
             </div>
+        </div>
+    </div>
+
+    <!-- Poster Lightbox Modal -->
+    <div class="poster-modal" id="posterModal" aria-hidden="true" role="dialog" aria-label="Full-size MEKA Movie Poster">
+        <div class="poster-modal-overlay" id="posterModalOverlay"></div>
+        <div class="poster-modal-content">
+            <button class="poster-modal-close" id="posterModalClose" aria-label="Close poster">&times;</button>
+            <img src="assets/poster.jpg?v=7" alt="MEKA Official Movie Poster - Full Size" class="poster-modal-img" id="posterModalImg">
         </div>
     </div>
 
