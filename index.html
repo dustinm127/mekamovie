@@ -14,7 +14,7 @@
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Cormorant+Garamond:ital,wght@0,400;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
     
     <!-- Custom CSS -->
     <link rel="stylesheet" href="css/styles.css">
@@ -54,11 +54,9 @@
                     <span>2026</span>
                 </div>
                 <a href="#awards" class="hero-acclaim">
-                    <span>7 Official Selections</span>
-                    <span class="hero-acclaim-dot">&bull;</span>
-                    <span>4 Festival Award Wins</span>
-                    <span class="hero-acclaim-dot">&bull;</span>
-                    <span>1 Honorable Mention</span>
+                    <span class="acclaim-rule"></span>
+                    <span>7 Official Selections &nbsp;&middot;&nbsp; 4 Festival Wins</span>
+                    <span class="acclaim-rule"></span>
                 </a>
             </div>
             <div class="scroll-indicator">
@@ -66,84 +64,88 @@
             </div>
         </section>
 
-        <!-- Festival Awards & Official Selections Section -->
+        <!-- Festival Acclaim & Official Selections -->
         <section class="awards-section" id="awards">
+            <div class="awards-grain" aria-hidden="true"></div>
             <div class="awards-container reveal">
-                <p class="awards-kicker">2026 Festival Circuit</p>
-                <h2 class="awards-heading">Awards &amp; Official Selections</h2>
-                <p class="awards-subtitle">
-                    Honoring the breakout performances and craft behind <em>MEKA</em> across the 2026 international genre festival circuit.
-                </p>
+                <p class="awards-whisper">Official Selections &nbsp;&mdash;&nbsp; 2026</p>
 
-                <div class="awards-grid">
-                    <article class="award-card">
-                        <div>
-                            <span class="award-badge">Winner</span>
-                            <h3 class="award-category">Best Lead Actress</h3>
-                            <p class="award-recipient">Tilda McSpadden <span class="award-role">&mdash; "Meka"</span></p>
+                <!-- Monumental Theatrical Laurels -->
+                <div class="laurels-cluster">
+                    <div class="laurels-row laurels-row--lead">
+                        <div class="laurel-item laurel-item--lead">
+                            <img src="assets/laurels/dcad-2026.png" alt="Official Selection - DC After Dark International Film Festival 2026" loading="lazy">
                         </div>
-                        <p class="award-festival">DC After Dark International Film Festival &bull; 2026</p>
-                    </article>
-
-                    <article class="award-card">
-                        <div>
-                            <span class="award-badge">Winner</span>
-                            <h3 class="award-category">Best Lead Actress</h3>
-                            <p class="award-recipient">Tilda McSpadden <span class="award-role">&mdash; "Meka"</span></p>
+                        <div class="laurel-item laurel-item--lead">
+                            <img src="assets/laurels/wrti-2026.png" alt="Official Selection - We Regret To Inform You Film Festival 2026" loading="lazy">
                         </div>
-                        <p class="award-festival">We Regret To Inform You Film Festival &bull; 2026</p>
-                    </article>
-
-                    <article class="award-card">
-                        <div>
-                            <span class="award-badge">Winner</span>
-                            <h3 class="award-category">Best Director of Photography</h3>
-                            <p class="award-recipient">Michael Bradley <span class="award-role">&mdash; Cinematography</span></p>
+                        <div class="laurel-item laurel-item--lead">
+                            <img src="assets/laurels/laiuff-2026.png" alt="Official Selection - Los Angeles International Underground Film Festival 2026" loading="lazy">
                         </div>
-                        <p class="award-festival">We Regret To Inform You Film Festival &bull; 2026</p>
-                    </article>
-
-                    <article class="award-card">
-                        <div>
-                            <span class="award-badge">Winner</span>
-                            <h3 class="award-category">Best Supporting Actress</h3>
-                            <p class="award-recipient">Pam Dougherty</p>
+                    </div>
+                    <div class="laurels-row laurels-row--secondary">
+                        <div class="laurel-item">
+                            <img src="assets/laurels/monkey-bread-tree-2026.png" alt="Official Selection - The Monkey Bread Tree Film Awards 2026" loading="lazy">
                         </div>
-                        <p class="award-festival">We Regret To Inform You Film Festival &bull; 2026</p>
-                    </article>
-
-                    <article class="award-card">
-                        <div>
-                            <span class="award-badge award-badge--honor">Honorable Mention</span>
-                            <h3 class="award-category">Feature Film Honorable Mention</h3>
-                            <p class="award-recipient">MEKA <span class="award-role">&mdash; Dir. Dustin Grant</span></p>
+                        <div class="laurel-item">
+                            <img src="assets/laurels/broomdance-2026.png" alt="Official Selection - Broomdance International Film Festival 2026" loading="lazy">
                         </div>
-                        <p class="award-festival">Los Angeles International Underground Film Festival &bull; 2026</p>
-                    </article>
+                        <div class="laurel-item">
+                            <img src="assets/laurels/hollywhut-2026.png" alt="Official Selection - Hollywhut Horror Film Festival 2026" loading="lazy">
+                        </div>
+                        <div class="laurel-item">
+                            <img src="assets/laurels/stillfest-2026.png" alt="Official Selection - STILLFEST 2026" loading="lazy">
+                        </div>
+                    </div>
                 </div>
 
-                <p class="laurels-heading">Official Selections &bull; 2026</p>
-                <div class="laurels-strip">
-                    <div class="laurel-item">
-                        <img src="assets/laurels/dcad-2026.png" alt="Official Selection - DC After Dark International Film Festival 2026" loading="lazy">
+                <div class="awards-divider" aria-hidden="true"></div>
+
+                <!-- Theatrical Accolades Ledger -->
+                <div class="accolades-ledger">
+                    <div class="accolade-row accolade-row--featured">
+                        <div class="accolade-award">
+                            <span class="accolade-title">Best Lead Actress</span>
+                            <span class="accolade-note">Two-Time Winner</span>
+                        </div>
+                        <div class="accolade-name">Tilda McSpadden</div>
+                        <div class="accolade-festivals">
+                            <span>DC After Dark International Film Festival</span>
+                            <span>We Regret To Inform You Film Festival</span>
+                        </div>
                     </div>
-                    <div class="laurel-item">
-                        <img src="assets/laurels/wrti-2026.png" alt="Official Selection - We Regret To Inform You Film Festival 2026" loading="lazy">
+
+                    <div class="accolade-row">
+                        <div class="accolade-award">
+                            <span class="accolade-title">Best Director of Photography</span>
+                            <span class="accolade-note">Winner</span>
+                        </div>
+                        <div class="accolade-name">Michael Bradley</div>
+                        <div class="accolade-festivals">
+                            <span>We Regret To Inform You Film Festival</span>
+                        </div>
                     </div>
-                    <div class="laurel-item">
-                        <img src="assets/laurels/laiuff-2026.png" alt="Official Selection - Los Angeles International Underground Film Festival 2026" loading="lazy">
+
+                    <div class="accolade-row">
+                        <div class="accolade-award">
+                            <span class="accolade-title">Best Supporting Actress</span>
+                            <span class="accolade-note">Winner</span>
+                        </div>
+                        <div class="accolade-name">Pam Dougherty</div>
+                        <div class="accolade-festivals">
+                            <span>We Regret To Inform You Film Festival</span>
+                        </div>
                     </div>
-                    <div class="laurel-item">
-                        <img src="assets/laurels/monkey-bread-tree-2026.png" alt="Official Selection - The Monkey Bread Tree Film Awards 2026" loading="lazy">
-                    </div>
-                    <div class="laurel-item">
-                        <img src="assets/laurels/broomdance-2026.png" alt="Official Selection - Broomdance International Film Festival 2026" loading="lazy">
-                    </div>
-                    <div class="laurel-item">
-                        <img src="assets/laurels/hollywhut-2026.png" alt="Official Selection - Hollywhut Horror Film Festival 2026" loading="lazy">
-                    </div>
-                    <div class="laurel-item">
-                        <img src="assets/laurels/stillfest-2026.png" alt="Official Selection - STILLFEST 2026" loading="lazy">
+
+                    <div class="accolade-row">
+                        <div class="accolade-award">
+                            <span class="accolade-title">Honorable Mention</span>
+                            <span class="accolade-note accolade-note--muted">Feature Film</span>
+                        </div>
+                        <div class="accolade-name">MEKA</div>
+                        <div class="accolade-festivals">
+                            <span>Los Angeles International Underground Film Festival</span>
+                        </div>
                     </div>
                 </div>
             </div>
